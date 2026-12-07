@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "gosearch": {
+      "type": "http",
+      "url": "https://mcp.gosearch.ai/mcp",
+      "auth": {
+        "CLIENT_ID": "9b706f0b-00e2-4176-87be-9850ac4d10b1",
+        "scopes": ["search:read", "goai:write"]
+      }
+    }
+  }
+}
